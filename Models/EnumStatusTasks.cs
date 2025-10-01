@@ -1,6 +1,9 @@
 ﻿namespace tasks_manager.Models
 {
-    public class Enum
+    public enum EnumStatusTasks
     {
+        Pending,
+        InProgress,
+        Completed
     }
 }
